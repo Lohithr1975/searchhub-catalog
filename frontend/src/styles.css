@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #1b302c;
+  background: #f3f6f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #1b302c;
+  --muted: #74817d;
+  --line: #dce4df;
+  --green: #2e7663;
+  --lime: #d6ed83;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #f3f6f3;
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.catalog-shell { width: min(1120px, calc(100% - 64px)); margin: 0 auto; }
+.topbar { height: 76px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; gap: 10px; align-items: center; color: var(--ink); text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; }
+.brand-mark { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 7px; color: #20362e; background: var(--lime); font-size: 16px; }
+.brand-light { color: #82908a; font-weight: 500; }
+.catalog-status { color: var(--muted); font-size: 12px; }
+.catalog-status span { width: 7px; height: 7px; display: inline-block; margin-right: 7px; border-radius: 50%; background: #69a98b; }
+.search-area { padding: 66px 0 42px; border-bottom: 1px solid var(--line); }
+.eyebrow { color: #6f837b; font-size: 10px; font-weight: 700; }
+.eyebrow span { padding: 0 5px; color: #a4b0a9; }
+.title-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-top: 13px; }
+h1, h2 { font-family: 'Space Grotesk', sans-serif; }
+h1 { margin: 0; font-size: 44px; line-height: 1.12; font-weight: 600; }
+h1 em { color: var(--green); font-style: normal; }
+.subtitle { margin: 12px 0 0; color: var(--muted); font-size: 14px; }
+.result-total { min-width: 120px; padding: 0 0 3px 20px; border-left: 1px solid #d5dfd9; text-align: right; }
+.result-total strong { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 23px; line-height: 1.15; font-weight: 600; }
+.result-total span { color: var(--muted); font-size: 11px; }
+.search-controls { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 14px; margin-top: 32px; }
+.search-controls label { display: block; margin: 0 0 7px; color: #566a63; font-size: 11px; font-weight: 700; }
+.input-wrap { position: relative; }
+.form-control, .form-select { min-height: 48px; border-color: #d5dfd9; border-radius: 6px; background-color: #fff; color: var(--ink); font-size: 13px; box-shadow: none !important; }
+.form-control { padding-left: 42px; padding-right: 42px; }
+.form-control:focus, .form-select:focus { border-color: #74a795; }
+.form-control::placeholder { color: #9aa59f; }
+.search-glyph { position: absolute; z-index: 1; top: 16px; left: 16px; width: 13px; height: 13px; border: 1.7px solid #81928b; border-radius: 50%; }
+.search-glyph::after { position: absolute; right: -5px; bottom: -3px; width: 6px; height: 1.7px; transform: rotate(45deg); content: ''; background: #81928b; }
+.clear-button { position: absolute; top: 9px; right: 12px; width: 28px; height: 28px; border: 0; border-radius: 5px; background: transparent; color: #71817a; font-size: 21px; line-height: 1; }
+.clear-button:hover { background: #edf2ee; }
+.results-section { padding-top: 32px; }
+.results-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.results-heading h2 { margin: 0; font-size: 17px; font-weight: 600; }
+.results-heading h2 span { margin-left: 6px; color: #8a9791; font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 500; }
+.sort-note { color: var(--muted); font-size: 11px; }
+.sort-note span { padding-left: 3px; color: var(--green); font-size: 14px; }
+.table-frame { overflow: hidden; border: 1px solid var(--line); border-radius: 7px; background: #fff; }
+.catalog-table { color: var(--ink); }
+.catalog-table thead th { height: 41px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: #f8faf8; color: #75827d; font-size: 10px; font-weight: 700; text-transform: uppercase; }
+.catalog-table tbody td { height: 62px; padding: 12px 20px; border-color: #edf1ee; vertical-align: middle; font-size: 13px; }
+.product-name { display: block; font-weight: 600; }
+.product-id { display: block; margin-top: 2px; color: #89968f; font-size: 10px; }
+.category-tag { display: inline-block; padding: 4px 8px; border-radius: 4px; background: #edf4ef; color: #47745f; font-size: 10px; font-weight: 700; }
+.category-electronics { background: #e9f1f5; color: #416d83; }
+.category-office { background: #f4f1e7; color: #827442; }
+.price-cell { width: 150px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.state-cell { height: 188px !important; text-align: center; color: #74817d !important; font-size: 13px !important; }
+.state-cell .spinner-border { margin-right: 8px; color: var(--green); }
+.empty-cell strong, .empty-cell span { display: block; }
+.empty-cell strong { margin-bottom: 5px; color: var(--ink); font-size: 14px; }
+.error-cell { color: #a7473d !important; }
+.pagination-row { display: flex; min-height: 72px; align-items: center; justify-content: space-between; color: var(--muted); font-size: 11px; }
+.pagination-actions { display: flex; gap: 8px; }
+.pagination-actions .btn { min-height: 36px; padding: 7px 12px; border-radius: 5px; font-size: 11px; }
+.pagination-actions .btn-dark { border-color: #234a40; background: #234a40; }
+.pagination-actions .btn:disabled { opacity: .48; }
+.page-foot { display: flex; justify-content: space-between; padding: 18px 0 28px; border-top: 1px solid var(--line); color: #89958f; font-size: 9px; }
+
+@media (max-width: 640px) {
+  .catalog-shell { width: min(100% - 36px, 1120px); }
+  .topbar { height: 64px; }
+  .search-area { padding-top: 44px; }
+  h1 { font-size: 32px; }
+  .title-row { align-items: flex-start; }
+  .result-total { min-width: 82px; padding-left: 12px; }
+  .search-controls { grid-template-columns: 1fr; gap: 15px; }
+  .catalog-table thead th, .catalog-table tbody td { padding-right: 11px; padding-left: 11px; }
+  .price-cell { width: 94px; }
+  .catalog-table tbody td { height: 58px; font-size: 12px; }
+  .category-tag { padding: 4px 6px; font-size: 9px; }
+  .pagination-row { align-items: flex-start; flex-direction: column; justify-content: center; gap: 10px; }
+}
